@@ -67,13 +67,17 @@
             `new_token.append(f1)`
             `break`
 
-### the above code is written to eliminate the words that have frequency less than 5       
+### The above code is written to eliminate the words that have frequency less than 5       
 
 `freq = nltk.FreqDist(new_token)`
-#### the function nltk.FreqDist is used to get the frequency distribution of the clean_tokens set
+### The function nltk.FreqDist is used to get the frequency distribution of the clean_tokens set
 
 `freq.plot(10, cumulative=False)`
-
-
-#### used the plot function to virtualize our finding
+### Used the plot function to virtualize our finding as line graph
 ![](https://github.com/mnitinreddy/CSCE-5290-ICE-1/blob/main/graph.PNG)
+
+`bar_freq = {i:j for i,j in freq.items() if j > 60}`
+`plt.bar(bar_freq.keys(), bar_freq.values())`
+`plt.show()`
+### Used the plt.bar function to virtualize our finding as bar graph
+
