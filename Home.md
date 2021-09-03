@@ -80,4 +80,4 @@
 `plt.bar(bar_freq.keys(), bar_freq.values())`
 `plt.show()`
 ### Used the plt.bar function to virtualize our finding as bar graph
-
+![](https://github.com/mnitinreddy/CSCE-5290-ICE-1/blob/main/graph2.PNG)
