@@ -35,25 +35,25 @@
 
 #### The output of above block
 
+
+
 `tokens = [t for t in text.split()]`
 
-#### text.split is used to split the text into tokens
+#### this step tokenizes the the text 
 
 `clean_tokens = tokens[:]`
 
 
 `print(clean_tokens)`
 
-![](https://github.com/Govind007007/CSCE-5290-NLP-ICE-1/blob/8b2730675c26a0c22e02aea3d419cf71bb207585/op3.JPG)
-
-#### output after tokenising
+#### result following tokenisation
 
 `for token in tokens:`
 
     `if token in stopwords.words('english'):`
 
         `clean_tokens.remove(token)`
-#### We have used the stopwords.words('english') to get the list of stop words in the english language and then we compared the resulted tokens with the #### existing set and removed the stopwords with the help of clean
+#### We utilized the stopwords function to get the list of all the known stop words in english and removed them from the list _clean_token_
 
 
 `new_token = []`
@@ -66,15 +66,13 @@
         `if(i == 5):`
             `new_token.append(f1)`
             `break`
-      ####the above codeblock is written inorder to eliminate the values of       
+
+### the above code is written to eliminate the words that have frequency less than 5       
 
 `freq = nltk.FreqDist(new_token)`
-#### nltk.FreqDist is used to get the frequency distribution for the clean_tokens set
-
-
+#### the function nltk.FreqDist is used to get the frequency distribution of the clean_tokens set
 
 `freq.plot(10, cumulative=False)`
 
 
-####The plot from matplotlib is used for plotting the graph
-![](https://github.com/Govind007007/CSCE-5290-NLP-ICE-1/blob/8b2730675c26a0c22e02aea3d419cf71bb207585/op4.JPG)
+#### used the plot function to virtualize our finding
