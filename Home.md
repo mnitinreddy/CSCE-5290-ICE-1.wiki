@@ -32,8 +32,7 @@
 
 `print(text)`
 ### below is the output after the application of BeautifulSoup
-
-#### The output of above block
+![](https://github.com/mnitinreddy/CSCE-5290-ICE-1/blob/main/code%202.PNG)
 
 
 
@@ -47,6 +46,7 @@
 `print(clean_tokens)`
 
 #### result following tokenisation
+![](https://github.com/mnitinreddy/CSCE-5290-ICE-1/blob/main/Capture%204.PNG)
 
 `for token in tokens:`
 
@@ -54,7 +54,7 @@
 
         `clean_tokens.remove(token)`
 #### We utilized the stopwords function to get the list of all the known stop words in english and removed them from the list _clean_token_
-
+![](https://github.com/mnitinreddy/CSCE-5290-ICE-1/blob/main/code%203.PNG)
 
 `new_token = []`
 
@@ -76,3 +76,4 @@
 
 
 #### used the plot function to virtualize our finding
+![](https://github.com/mnitinreddy/CSCE-5290-ICE-1/blob/main/graph.PNG)
