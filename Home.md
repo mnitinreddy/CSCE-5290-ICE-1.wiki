@@ -20,23 +20,18 @@
 `html = response.read()`
 
 `print(html)`
+#### prints the complete html text of the imported URL. Below is the snip of the output
 
-#### output for above code
-
-
-
-
-#### used to check the values obtained to html
+![](https://github.com/mnitinreddy/CSCE-5290-ICE-1/blob/main/code%201.PNG)
 
 `soup = BeautifulSoup(html,"html5lib")`
 
-#### in the soup variable in the above, the html word is removed from the extracted resulted text from the web page
+#### in BeautifulSoup variable _soup_ , the html related tags and syntaxes are removed
 
 `text = soup.get_text(strip=True)`
 
 `print(text)`
-
-![](https://github.com/Govind007007/CSCE-5290-NLP-ICE-1/blob/8b2730675c26a0c22e02aea3d419cf71bb207585/op2.JPG)
+### below is the output after the application of BeautifulSoup
 
 #### The output of above block
 
